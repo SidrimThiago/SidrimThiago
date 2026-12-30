@@ -1,23 +1,29 @@
-#  Olá! Eu sou Thiago Sidrim 
+# Olá! Eu sou Thiago Sidrim Melo
 
-### CTO & Co-Founder @ NXS Hub | Arquiteto de Software
+### Software Engineer | TypeScript · Node.js · React/Next.js | SaaS
 
-Sou estudante de Engenharia da Computação e atuo como CTO e Tech Lead. Minha especialidade é transformar regras de negócios complexas em arquiteturas escaláveis, seguras e de alta performance. 
+Desenvolvedor full-stack com experiência desde 2023 em produtos SaaS web e mobile, trabalhando principalmente com TypeScript, Node.js, React, Next.js e PostgreSQL. Atuo de forma hands-on em interfaces, APIs, integrações e regras de negócio, com liderança técnica mantendo participação direta na engenharia do produto.
 
-Atualmente, lidero o desenvolvimento de soluções **Enterprise (SaaS e BaaS)**, focando em sistemas transacionais, integrações financeiras e infraestrutura em nuvem para clientes *high-ticket*.
+- **Nexus Skill** — Full-Stack Engineer (jan/2023–dez/2025) e CTO (jan/2026–atual): plataforma SaaS multi-tenant com mais de 500 usuários, autenticação, autorização/RBAC e isolamento por organização; liderança de uma equipe de 4 pessoas.
+- **NXSHUB** — Co-fundador e CTO (nov/2024–atual), atuação hands-on em produtos como Nexus Flow, ChopPro e Mivybook (https://mivybook.com).
+- **Reszon — Varejo Inteligente** — Junior Software Engineer, part-time (nov/2024–jul/2025).
 
----
+**Formação:** Técnico em Informática pela Fundação Matias Machline (2024); Engenharia de Software na UniOpet, estudos pausados.
 
-###  O que eu faço:
--  **Arquitetura & Backend:** Construção de APIs robustas e microsserviços (Node.js, NestJS, TypeScript).
--  **CyberSec & Fintech:** Foco pesado em segurança, Row-Level Security (RLS), JWT, proteção contra IDOR e transações idempotentes.
--  **Cloud & Infra:** Orquestração de bancos de dados relacionais e infraestrutura otimizada (PostgreSQL, Supabase, Cloudflare R2, VPS, Docker).
--  **IA & Automação:** Entusiasta e pesquisador de modelos de Inteligência Artificial rodando localmente (Ollama, llama.cpp, Hugging Face).
--  **Frontend & Mobile:** Desenvolvimento de interfaces modernas e aplicativos nativos com React, Next.js e Expo.
+**Idiomas:** Português (nativo) · Inglês B2 · Francês A2 · Russo A1
 
 ---
 
-###  Tech Stack & Ferramentas
+### O que eu faço
+- **Backend & APIs:** Node.js com Fastify e Express, TypeScript, PostgreSQL e Prisma; sistemas transacionais, concorrência e consistência de dados.
+- **Frontend & Mobile:** React, Next.js e React Native.
+- **Autenticação e autorização:** RBAC, isolamento multi-tenant e Supabase com Row Level Security em projetos próprios.
+- **Processamento assíncrono:** Redis/BullMQ; RabbitMQ em FocusThink e Mivybook; Amazon SQS no Nexus Skill. Apache Kafka em estudos.
+- **Qualidade e entrega:** testes automatizados, Docker e CI/CD.
+
+---
+
+### Tech Stack & Ferramentas
 
 **Backend & Infra**
 <p>
@@ -42,12 +48,13 @@ Atualmente, lidero o desenvolvimento de soluções **Enterprise (SaaS e BaaS)**,
 ### 📊 GitHub Stats
 
 <p align="center">
-!(https://github-readme-stats.vercel.app/api?username=SidrimThiago&show_icons=true&theme=radical)
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=SidrimThiago&show_icons=true&theme=radical"/>
 </p>
 
 ---
 
-### 🌐 Conecte-se comigo:
+### 🌐 Conecte-se comigo
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-sidrim-63b178216/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-sidrim/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sidrim-portfolio.vercel.app)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/starhyxx/)
